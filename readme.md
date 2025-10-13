@@ -24,7 +24,7 @@ window.debugOverlay.log('Ahoj svet!');
 ```
 
 ## Autor
-Peter Markus Kadek
+Peter Markuška DEK
 
 ## Licencia
 MIT
