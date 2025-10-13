@@ -5,10 +5,13 @@ Tento projekt poskytuje jednoduchý JavaScriptový overlay pre debugovanie priam
 ## Použitie
 
 1. Skopírujte súbor `on-screen-debugger.js` do vášho projektu.
-2. Pridajte tento skript do vašej HTML stránky:
+2. Pridajte tento skript do vašej HTML stránky <b>ako prvý priamo za otvárací <head> tag</b>:
 
 ```html
-<script src="on-screen-debugger.js"></script>
+<head>
+	<script src="on-screen-debugger.js"></script>
+	<!-- ostatné tagy -->
+</head>
 ```
 3. Používajte API overlayu na zobrazovanie správ podľa potreby (viď dokumentáciu v kóde).
 
